@@ -15,13 +15,13 @@
     Modularna struktura: logika konwersji oddzielona od GUI
 
 ## Struktura projektu
-unit-converter/
-│
-├── src/
-│     ├── converter.py     # logika konwersji jednostek
-│     └── app.py           # aplikacja GUI (Tkinter)
-│
-└── README.md
+    unit-converter/
+    │
+    ├── src/
+    │     ├── converter.py     # logika konwersji jednostek
+    │     └── app.py           # aplikacja GUI (Tkinter)
+    │
+    └── README.md
 
 ## Jak uruchomić projekt
     1.Przejdź do folderu projektu:
