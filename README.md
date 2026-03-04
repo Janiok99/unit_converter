@@ -1,6 +1,6 @@
-#Unit Converter (GUI)
+# Unit Converter (GUI)
 
-#Funkcjonalności
+## Funkcjonalności
     1.Konwersja temperatur:
         Celsius → Fahrenheit
         Fahrenheit → Celsius
@@ -14,7 +14,7 @@
     Obsługa błędów (np. nieprawidłowe dane wejściowe)
     Modularna struktura: logika konwersji oddzielona od GUI
 
-#Struktura projektu
+## Struktura projektu
 unit-converter/
 │
 ├── src/
@@ -23,25 +23,25 @@ unit-converter/
 │
 └── README.md
 
-#Jak uruchomić projekt
+## Jak uruchomić projekt
     1.Przejdź do folderu projektu:
         cd unit-converter
     2.Uruchom aplikację:
         python src/app.py
     3.Pojawi się okno konwertera z polem do wpisania wartości i listą dostępnych konwersji.
 
-#Wymagania
+## Wymagania
     Projekt nie wymaga żadnych zewnętrznych bibliotek.
     Tkinter jest częścią standardowej instalacji Python 3.8+.
 
-#Opis działania
-Aplikacja składa się z dwóch modułów:
+## Opis działania
+    Aplikacja składa się z dwóch modułów:
     converter.py — zawiera funkcje matematyczne odpowiedzialne za konwersję jednostek.
     app.py — tworzy interfejs okienkowy, obsługuje zdarzenia i wyświetla wynik użytkownikowi.
 
-Po wpisaniu wartości i wybraniu typu konwersji aplikacja:
-    1.Pobiera wartość z pola tekstowego. 
-    2.Sprawdza, czy jest liczbą.
-    3.Wykonuje odpowiednią funkcję konwersji.
-    4.Wyświetla wynik w oknie.
+    Po wpisaniu wartości i wybraniu typu konwersji aplikacja:
+        1.Pobiera wartość z pola tekstowego. 
+        2.Sprawdza, czy jest liczbą.
+        3.Wykonuje odpowiednią funkcję konwersji.
+        4.Wyświetla wynik w oknie.
 
